@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-12-13T21:06:56+01:00",
+  "windows": "10.0.19045",
+  "processor": "Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz",
+  "logical": 6,
+  "memory_MiB": 16325,
+  "available_MiB": 5128,
+  "disk_bytes": 959485698048,
+  "free_bytes": 117510664192,
+  "python": "3.13.4",
+  "nvidia": [
+    "name, driver_version, memory.total [MiB], memory.free [MiB], compute_cap",
+    "NVIDIA GeForce GTX 1650, 621.47, 4096 MiB, 3023 MiB, 7.5"
+  ],
+  "blender": "Blender 5.3.1",
+  "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+  "test": [
+    {
+      "blender": "5.3.1",
+      "build": "6dba84d904e6",
+      "python": "3.13.13",
+      "target": "CPU",
+      "devices": [
+        "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel"
+      ],
+      "resolution": [
+        640,
+        360
+      ],
+      "samples": 32,
+      "bounces": 6,
+      "denoise": false,
+      "exr_bytes": 265118,
+      "first_s": 3.5542,
+      "next_s": [
+        2.8879,
+        2.639,
+        4.1906
+      ],
+      "median_next_s": 2.8879
+    },
+    {
+      "blender": "5.3.1",
+      "build": "6dba84d904e6",
+      "python": "3.13.13",
+      "target": "CUDA",
+      "devices": [
+        "NVIDIA GeForce GTX 1650"
+      ],
+      "resolution": [
+        640,
+        360
+      ],
+      "samples": 32,
+      "bounces": 6,
+      "denoise": false,
+      "exr_bytes": 265134,
+      "first_s": 0.9175,
+      "next_s": [
+        0.6948,
+        0.6138,
+        0.7784
+      ],
+      "median_next_s": 0.6948
+    },
+    {
+      "blender": "5.3.1",
+      "build": "6dba84d904e6",
+      "python": "3.13.13",
+      "target": "OPTIX",
+      "devices": [
+        "NVIDIA GeForce GTX 1650"
+      ],
+      "resolution": [
+        640,
+        360
+      ],
+      "samples": 32,
+      "bounces": 6,
+      "denoise": false,
+      "exr_bytes": 265140,
+      "first_s": 1.0811,
+      "next_s": [
+        0.8389,
+        0.7051,
+        0.6941
+      ],
+      "median_next_s": 0.7051
+    }
+  ]
+}

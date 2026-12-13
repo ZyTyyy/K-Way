@@ -1,0 +1,18 @@
+# État propre à une station ou fichiers reconstruits
+14_TOOLS/local/
+14_TOOLS/.venv/
+15_CACHE/*
+!15_CACHE/.gitkeep
+11_RENDER/*
+!11_RENDER/.gitkeep
+13_DELIVERY/*
+!13_DELIVERY/.gitkeep
+04_ASSETS/Characters/library/
+*.blend[0-9]*
+**/__pycache__/
+*.pyc
+*.tmp
+.env
+# Sources tierces à garder en dépôt privé autorisé uniquement
+**/restricted/
+*.key
